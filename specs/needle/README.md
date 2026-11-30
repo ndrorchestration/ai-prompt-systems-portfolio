@@ -10,7 +10,7 @@ For NIST AI RMF / ISO 42001 governance mapping, see:
 [ai-governance-frameworks/docs/needle-templates/](https://github.com/ndrorchestration/ai-governance-frameworks/tree/main/docs/needle-templates)
 
 For the canonical NDR pattern cross-reference, see:
-[DGAF-Framework/docs/needle/TEMPLATE_REGISTRY.md](https://github.com/ndrorchestration/DGAF-Framework/blob/main/docs/needle/TEMPLATE_REGISTRY.md)
+[DGAF-Framework/docs/needle/TEMPLATE_REGISTRY.md](https://github.com/ndrorchestration/Agentic-Governance-Orchestrator/blob/main/docs/needle/TEMPLATE_REGISTRY.md)
 
 ## Templates
 
